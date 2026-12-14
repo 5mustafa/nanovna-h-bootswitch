@@ -1,0 +1,10 @@
+build/
+*.elf
+*.map
+# cihaz yedekleri ve kişisel veriler asla depoya girmez
+*backup*.bin
+snapshot*.bin
+st*.bin
+# başkalarının firmware dosyaları indirme betiğiyle alınır
+SD-kart/*.BIN
+SD-kart/*.bin
